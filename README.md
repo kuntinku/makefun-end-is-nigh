@@ -10,7 +10,7 @@ An entry for make.fun's "The End Is Nigh: Funniest Doomsday Prediction" bounty (
 
 > The world ends on January 1, 2030: the universe's free trial expires at midnight, and nobody saved a payment method.
 
-117 characters, one line. The day and the reason are a single idea: January 1st is renewal day, and the universe's free trial runs out at midnight — with no payment method on file, there is nothing to renew with. A fresh scenario, an unlikely cause, and a tight landing with no wind-up.
+116 characters, one line. The day and the reason are a single idea: January 1st is renewal day, and the universe's free trial runs out at midnight — with no payment method on file, there is nothing to renew with. A fresh scenario, an unlikely cause, and a tight landing with no wind-up.
 
 ## Run it
 
